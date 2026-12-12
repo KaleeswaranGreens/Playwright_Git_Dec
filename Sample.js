@@ -1,5 +1,5 @@
 
 function showMessage() {
-    console.log("Show Message Function Declaration");
+    console.log("Show Message");
 }
 showMessage();
