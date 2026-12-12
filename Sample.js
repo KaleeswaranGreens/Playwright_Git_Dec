@@ -1,9 +1,5 @@
-
-function showMessage() {
-    console.log("Show Message");
-}
-showMessage();
-
-function message(params) {
-    console.log("Message Function");
+class EmployeeDetails {
+    employeeName(parameters) {
+        console.log("Employee Name is : Karan")
+    }
 }
